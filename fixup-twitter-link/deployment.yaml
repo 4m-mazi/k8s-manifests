@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: fixup-twitter-link
-          image: ghcr.io/4m-mazi/fixup-twitter-link:main@sha256:17fc6d22f0ec74594f10b94930e09bfcad3091a97c3835af4531caec66efa0df
+          image: ghcr.io/4m-mazi/fixup-twitter-link:main@sha256:ef8275dc4830b1dbadfeb5b19e098038838943e536b60de877f6aed2b35411af
           envFrom:
             - secretRef:
                 name: fixup-twitter-link-secret
